@@ -1,4 +1,4 @@
-欲使用，先複製 `opencc_starburst/*` 至 RIME 使用者資料目錄的 `opencc` 資料夾下。
+欲使用，先複製 `opencc_starburst/*` 至 RIME 使用者資料目錄的 `opencc` 資料夾下 (沒有請自己建立一個)。
 
 接著在輸入方案中加入以下開關：
 
